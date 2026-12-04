@@ -3,7 +3,7 @@
 > Clearroom ("Clearroom: Photo Cleaner") is an iPhone app that cleans up photo storage. It finds duplicate photos, similar shots (and suggests the best one, with the reason), blurry photos and receipts, old screenshots, large videos and duplicate contacts. Everything runs on the iPhone: no account, no servers, no ads, no tracking. Every size shown comes from real file sizes. Nothing is deleted without the user's confirmation, and deleted photos stay in Recently Deleted for 30 days.
 
 Key facts:
-- Platform: iPhone, iOS 17 and later.
+- Platform: iPhone, iOS 17 and later. On the App Store: https://apps.apple.com/app/clearroom-photo-cleaner/id6837997892
 - Price: free to scan and to delete up to 30 items a day. Clearroom Pro: $19.99/year (14-day free trial), $3.99/month, or $29.99 once. No weekly plan.
 - Privacy: photos and contacts never leave the phone. No analytics or ad SDKs.
 - Made by one independent developer.
